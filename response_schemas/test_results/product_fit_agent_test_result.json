@@ -1,0 +1,41 @@
+{
+  "agent_name": "Product Fit Agent",
+  "agent_id": "6968b1eff038ff7259fe3a65",
+  "test_message": "Evaluate product fit for lead: Acme Corp, SaaS company, 150 employees, Series B funded, Tech stack includes Salesforce and HubSpot",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-01-15T09:25:16.214448",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "icp_score": 88,
+      "icp_breakdown": {
+        "company_size_fit": 90,
+        "industry_fit": 95,
+        "tech_stack_fit": 85,
+        "budget_fit": 85,
+        "intent_signals_strength": 85
+      },
+      "lead_score": 87,
+      "fit_assessment": "excellent",
+      "win_probability": 82,
+      "similar_won_deals": 14,
+      "discovery_questions": [
+        "Can you share your current growth objectives and any planned changes to your tech stack this year?",
+        "How is your team leveraging Salesforce and HubSpot to manage customer relationships and marketing automation?",
+        "What are the main challenges you\u2019re experiencing as you scale post-Series B, particularly around process automation or integration?"
+      ],
+      "priority_level": "hot",
+      "recommended_next_steps": [
+        "Schedule a tailored discovery call with key stakeholders",
+        "Prepare use cases showing wins with similar SaaS companies at similar growth stage"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Product Fit Agent",
+      "timestamp": "2024-06-18T04:10:52Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"icp_score\": 88,\n    \"icp_breakdown\": {\n      \"company_size_fit\": 90,\n      \"industry_fit\": 95,\n      \"tech_stack_fit\": 85,\n      \"budget_fit\": 85,\n      \"intent_signals_strength\": 85\n    },\n    \"lead_score\": 87,\n    \"fit_assessment\": \"excellent\",\n    \"win_probability\": 82,\n    \"similar_won_deals\": 14,\n    \"discovery_questions\": [\n      \"Can you share your current growth objectives and any planned changes to your tech stack this year?\",\n      \"How is your team leveraging Salesforce and HubSpot to manage customer relationships and marketing automation?\",\n      \"What are the main challenges you\u2019re experiencing as you scale post-Series B, particularly around process automation or integration?\"\n    ],\n    \"priority_level\": \"hot\",\n    \"recommended_next_steps\": [\n      \"Schedule a tailored discovery call with key stakeholders\",\n      \"Prepare use cases showing wins with similar SaaS companies at similar growth stage\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Product Fit Agent\",\n    \"timestamp\": \"2024-06-18T04:10:52Z\"\n  }\n}"
+}

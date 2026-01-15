@@ -2,6 +2,8 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import { AgentInterceptorProvider } from '@/components/AgentInterceptorProvider'
 import ErrorBoundary, { GlobalErrorModal } from '@/components/ErrorBoundary'
 import Home from './pages/Home'
+import LeadDetail from './pages/LeadDetail'
+import Settings from './pages/Settings'
 import NotFound from './pages/NotFound'
 
 export default function App() {
@@ -11,6 +13,8 @@ export default function App() {
         <AgentInterceptorProvider>
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/lead/:id" element={<LeadDetail />} />
+            <Route path="/settings" element={<Settings />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </AgentInterceptorProvider>

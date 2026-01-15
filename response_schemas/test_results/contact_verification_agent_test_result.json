@@ -1,0 +1,35 @@
+{
+  "agent_name": "Contact Verification Agent",
+  "agent_id": "6968b1bbf038ff7259fe3a56",
+  "test_message": "Verify contact details for: Sarah Chen, sarah.chen@acmecorp.com, VP of Engineering, Acme Corp",
+  "expected_purpose": "verification",
+  "timestamp": "2026-01-15T09:25:03.549617",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "email_status": "unverified",
+      "email_address": "sarah.chen@acmecorp.com",
+      "phone_status": "missing",
+      "phone_number": "",
+      "job_title": "VP of Engineering",
+      "job_title_verified": false,
+      "linkedin_url": "",
+      "linkedin_verified": false,
+      "verification_issues": [
+        "Apollo API unavailable\u2014unable to verify contact details"
+      ],
+      "data_gaps": [
+        "phone number",
+        "LinkedIn profile URL"
+      ],
+      "confidence_score": "10"
+    },
+    "metadata": {
+      "agent_name": "Contact Verification Agent",
+      "timestamp": "2024-06-11T20:07:44Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"email_status\": \"unverified\",\n    \"email_address\": \"sarah.chen@acmecorp.com\",\n    \"phone_status\": \"missing\",\n    \"phone_number\": \"\",\n    \"job_title\": \"VP of Engineering\",\n    \"job_title_verified\": false,\n    \"linkedin_url\": \"\",\n    \"linkedin_verified\": false,\n    \"verification_issues\": [\n      \"Apollo API unavailable\u2014unable to verify contact details\"\n    ],\n    \"data_gaps\": [\n      \"phone number\",\n      \"LinkedIn profile URL\"\n    ],\n    \"confidence_score\": \"10\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Contact Verification Agent\",\n    \"timestamp\": \"2024-06-11T20:07:44Z\"\n  }\n}"
+}

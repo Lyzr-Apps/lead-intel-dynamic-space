@@ -1,0 +1,31 @@
+{
+  "agent_name": "Company Intel Agent",
+  "agent_id": "6968b1a455d255804bb17e22",
+  "test_message": "Enrich company data for lead: Sarah Chen, sarah.chen@acmecorp.com, Acme Corp",
+  "expected_purpose": "enrichment",
+  "timestamp": "2026-01-15T09:25:00.365882",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "company_overview": "N/A",
+      "employee_count": "N/A",
+      "industry": "N/A",
+      "technographic_stack": [],
+      "financial_signals": {
+        "funding_stage": "N/A",
+        "estimated_revenue": "N/A",
+        "growth_indicators": []
+      },
+      "data_sources": [
+        "Apollo API"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Company Intel Agent",
+      "timestamp": "2024-06-13T13:01:44Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"company_overview\": \"N/A\",\n    \"employee_count\": \"N/A\",\n    \"industry\": \"N/A\",\n    \"technographic_stack\": [],\n    \"financial_signals\": {\n      \"funding_stage\": \"N/A\",\n      \"estimated_revenue\": \"N/A\",\n      \"growth_indicators\": []\n    },\n    \"data_sources\": [\"Apollo API\"]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Company Intel Agent\",\n    \"timestamp\": \"2024-06-13T13:01:44Z\"\n  }\n}"
+}

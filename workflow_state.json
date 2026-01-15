@@ -1,0 +1,40 @@
+{
+  "workflow_status": "complete",
+  "total_agents": 5,
+  "agents_created": 5,
+  "manager_agent": {
+    "agent_id": "6968b21155d255804bb17e30",
+    "name": "Lead Discovery Manager",
+    "status": "created"
+  },
+  "sub_agents": [
+    {
+      "agent_id": "6968b1a455d255804bb17e22",
+      "name": "Company Intel Agent",
+      "status": "created"
+    },
+    {
+      "agent_id": "6968b1bbf038ff7259fe3a56",
+      "name": "Contact Verification Agent",
+      "status": "created"
+    },
+    {
+      "agent_id": "6968b1d555d255804bb17e26",
+      "name": "News & Triggers Agent",
+      "status": "created"
+    },
+    {
+      "agent_id": "6968b1eff038ff7259fe3a65",
+      "name": "Product Fit Agent",
+      "status": "created"
+    }
+  ],
+  "response_schemas": [
+    "response_schemas/lead_discovery_manager_response.json",
+    "response_schemas/company_intel_agent_response.json",
+    "response_schemas/contact_verification_agent_response.json",
+    "response_schemas/news_triggers_agent_response.json",
+    "response_schemas/product_fit_agent_response.json"
+  ],
+  "last_updated": "2026-01-15T00:00:00Z"
+}

@@ -1,0 +1,174 @@
+{
+  "agent_name": "News & Triggers Agent",
+  "agent_id": "6968b1d555d255804bb17e26",
+  "agent_purpose": "research",
+  "description": "Returns recent company news, funding announcements, leadership changes, buyer intent signals, and purchase readiness assessment",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "recent_news": [
+        {
+          "headline": "string",
+          "date": "string",
+          "source": "string",
+          "relevance": "string"
+        }
+      ],
+      "funding_announcements": [
+        {
+          "type": "string",
+          "amount": "string",
+          "date": "string",
+          "investors": [
+            "string"
+          ]
+        }
+      ],
+      "leadership_changes": [
+        {
+          "role": "string",
+          "name": "string",
+          "change_type": "string",
+          "date": "string"
+        }
+      ],
+      "buyer_intent_signals": [
+        {
+          "signal_type": "string",
+          "description": "string",
+          "relevance_score": "number"
+        }
+      ],
+      "purchase_readiness": "string",
+      "key_triggers": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "recent_news": [
+        {
+          "headline": "Acme Corp Launches New Product Line Aiming at Sustainability",
+          "date": "2023-10-15",
+          "source": "TechCrunch",
+          "relevance": "high"
+        },
+        {
+          "headline": "Acme Corp Partners with XYZ Tech for Enhanced IoT Solutions",
+          "date": "2023-09-28",
+          "source": "Business Insider",
+          "relevance": "medium"
+        }
+      ],
+      "funding_announcements": [
+        {
+          "type": "Series B",
+          "amount": "$20 million",
+          "date": "2023-08-30",
+          "investors": [
+            "Investor Group A",
+            "Investor Group B"
+          ]
+        }
+      ],
+      "leadership_changes": [
+        {
+          "role": "VP Sales",
+          "name": "Jane Smith",
+          "change_type": "hired",
+          "date": "2023-09-15"
+        }
+      ],
+      "buyer_intent_signals": [
+        {
+          "signal_type": "job_posting",
+          "description": "Acme Corp is actively hiring for a new sales team in the Midwestern region.",
+          "relevance_score": 85
+        },
+        {
+          "signal_type": "expansion",
+          "description": "Acme Corp announced plans to expand operations into Europe by 2024.",
+          "relevance_score": 90
+        }
+      ],
+      "purchase_readiness": "high",
+      "key_triggers": [
+        "Recent Series B funding indicates growth plans",
+        "Expansion into Europe shows readiness for investment"
+      ]
+    },
+    "metadata": {
+      "agent_name": "News & Triggers Agent",
+      "timestamp": "2023-10-29T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-15T09:25:12.063969",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "recent_news": [
+        {
+          "headline": "Acme Corp Launches New Product Line Aiming at Sustainability",
+          "date": "2023-10-15",
+          "source": "TechCrunch",
+          "relevance": "high"
+        },
+        {
+          "headline": "Acme Corp Partners with XYZ Tech for Enhanced IoT Solutions",
+          "date": "2023-09-28",
+          "source": "Business Insider",
+          "relevance": "medium"
+        }
+      ],
+      "funding_announcements": [
+        {
+          "type": "Series B",
+          "amount": "$20 million",
+          "date": "2023-08-30",
+          "investors": [
+            "Investor Group A",
+            "Investor Group B"
+          ]
+        }
+      ],
+      "leadership_changes": [
+        {
+          "role": "VP Sales",
+          "name": "Jane Smith",
+          "change_type": "hired",
+          "date": "2023-09-15"
+        }
+      ],
+      "buyer_intent_signals": [
+        {
+          "signal_type": "job_posting",
+          "description": "Acme Corp is actively hiring for a new sales team in the Midwestern region.",
+          "relevance_score": 85
+        },
+        {
+          "signal_type": "expansion",
+          "description": "Acme Corp announced plans to expand operations into Europe by 2024.",
+          "relevance_score": 90
+        }
+      ],
+      "purchase_readiness": "high",
+      "key_triggers": [
+        "Recent Series B funding indicates growth plans",
+        "Expansion into Europe shows readiness for investment"
+      ]
+    },
+    "metadata": {
+      "agent_name": "News & Triggers Agent",
+      "timestamp": "2023-10-29T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}
